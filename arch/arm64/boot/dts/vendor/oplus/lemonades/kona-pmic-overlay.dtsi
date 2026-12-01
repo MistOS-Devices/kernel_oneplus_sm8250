@@ -156,7 +156,6 @@
 };
 
 &pm8150b_fg {
-	status = "okay";
 	nvmem-names = "fg_sdam";
 	nvmem = <&pm8150_sdam_2>;
 };
